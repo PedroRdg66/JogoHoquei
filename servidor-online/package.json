@@ -1,0 +1,9 @@
+{
+  "name": "hoquei-online-server",
+  "version": "1.0.0",
+  "description": "Servidor online (salas 1v1, salas abertas e ranking) para o jogo Hóquei em Patins",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "ws": "^8.18.0" }
+}
